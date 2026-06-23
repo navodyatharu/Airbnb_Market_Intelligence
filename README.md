@@ -131,8 +131,8 @@ This project implements an end-to-end analytics pipeline from raw Inside Airbnb 
 
 Tharushi Navodya
 
-- Email: tharushi@example.com
-- LinkedIn: https://www.linkedin.com/in/your-profile
+- Email: tharumk007@gmail.com
+- LinkedIn: https://www.linkedin.com/in/tharushi-navodya-514a8427a
 
 ---
 
