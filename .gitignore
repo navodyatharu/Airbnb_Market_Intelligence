@@ -185,3 +185,5 @@ cython_debug/
 
 # Raw Compressed Data files
 data/raw/
+# Processed data
+data/processed/
